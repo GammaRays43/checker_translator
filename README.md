@@ -1,1 +1,3 @@
 # checker_translator
+
+把各种神秘格式的checker转为testlib格式
