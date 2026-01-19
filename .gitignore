@@ -1,0 +1,49 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+
+# Build and temporary files
+build/
+dist/
+*.log
+*.pid
+*.seed
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Dependency directories
+venv/
+env/
+.venv/
+.env/
+
+# Test files
+*.test
+*.test.cpp
+
+# Compiler generated files
+*.o
+*.out
+*.exe
+
+# Testlib files
+testlib.h
+
+# Cache directories
+.cache/
+vector_store/

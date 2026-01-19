@@ -1,0 +1,20 @@
+# 核心依赖
+langchain
+langchain-openai
+
+# 数据模型
+pydantic
+pydantic-settings
+
+# 工具支持
+python-dotenv
+numpy
+
+# 代码处理
+black
+flake8
+isort
+
+# 其他
+python-magic
+requests
